@@ -11,3 +11,12 @@ A personal workspace for tracking and analyzing investments.
 ## Getting Started
 
 Clone this repository and explore the contents.
+
+```bash
+git clone https://github.com/BigLukowski/investments-workspace.git
+cd investments-workspace
+```
+
+## Contributing
+
+Feel free to open issues or pull requests for improvements.
